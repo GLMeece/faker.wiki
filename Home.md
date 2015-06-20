@@ -42,7 +42,7 @@ I intend to essentially copy the existing "generic" [English Person provider Pyt
 ### Challenges
 
 * The data from the census bureau is in a less-than-optimal format. For example, the name data is **IN ALL CAPS** (really, U.S. government - who does that?). 
-* I will need to transform the names such that first names are transformed from +ALL CAPITALS+ to +Title Text+.
+* I will need to transform the names such that first names are transformed from <u>ALL CAPITALS</u> to <u>Title Text</u>.
 * I will need to create a decent RegEx so that last names are transformed with some level of intelligence so that names like O'Connor, McBride, etc. are addressed properly.
 * A final run-through by hand will be needed to catch any edge cases, etc.
 * Once the data is cleaned up, I will need to create a formatting function to make it align as it currently does so that the appearance is consistent with the existing Python file.
